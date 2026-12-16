@@ -1,8 +1,5 @@
 # 📊 Sales Performance Analysis Dashboard – 2026
 
-
-# 📊 Sales Performance Analysis Dashboard – 2026
-
 <p align="center">
   <img src="sales-dashboard-thumbnail.png" alt="Sales Performance Dashboard 2026" width="100%">
 </p>
