@@ -1,7 +1,9 @@
 # 📊 Sales Performance Analysis Dashboard – 2026
 
 <p align="center">
-  <img src="sales-dashboard-thumbnail.png" alt="Sales Performance Dashboard 2026" width="100%">
+  <img src="Sales%20Performance%20Dashboard%202026.png"
+       alt="Sales Performance Dashboard 2026"
+       width="100%">
 </p>
 
 An interactive Sales Performance Dashboard built using Microsoft Excel to analyze sales performance, track key business KPIs, and generate meaningful business insights.
